@@ -14,7 +14,7 @@ const emprestimoSchema = new mongoose.Schema({
         }
     },
     status: { type: String, required: true, default: "Pendente"},
-    comentario: {type: String, default: ""}
+    //comentario: {type: String, default: ""}
 });
 
 export default mongoose.model("emprestimo", emprestimoSchema);
